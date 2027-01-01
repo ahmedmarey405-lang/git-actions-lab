@@ -1,2 +1,8 @@
 # git-actions-lab
-Playground for learning GitHub Actions
+
+A small playground repository for learning GitHub Actions.
+
+- `.github/workflows/hello.yml` - first workflow: checkout and a hello step
+- `.github/workflows/ci.yml` - tests, build, upload an artifact
+- `.github/workflows/matrix.yml` - a matrix over OS and Python version
+- `.github/workflows/pages.yml` - build and deploy this page to GitHub Pages
